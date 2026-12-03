@@ -1,0 +1,132 @@
+{
+  "checkpoint": "JOHNDOE-001",
+  "algorithm": "SHA-256",
+  "note": "Journal supplements are unmodified. Public national case-page snapshot has the single documented form-state removal. This manifest protects retained bytes.",
+  "files": [
+    {
+      "path": "sources/article.html",
+      "bytes": 287227,
+      "sha256": "8fc4b30e814a9fc14e6fa9c505477073cf2ff41c9a751b5472c0e7dd23ba3f7f"
+    },
+    {
+      "path": "sources/ncmpur_case.html",
+      "bytes": 18997,
+      "sha256": "89c96b3fae2644077b2f9d73d54e5ea57587d3138ca97f639bd2929e2ce35f1a"
+    },
+    {
+      "path": "sources/pone.0275902.s001.csv",
+      "bytes": 46200,
+      "sha256": "8012278879800f7b591a1b637c5f1d573c57c1bd45f6e490d852081f303a1bb9"
+    },
+    {
+      "path": "sources/pone.0275902.s002.csv",
+      "bytes": 190147,
+      "sha256": "efab2a29b4e2ecd453982bad4294b63342ee6f72bb0a332ae4e06ed90e8c2bbc"
+    },
+    {
+      "path": "sources/pone.0275902.s003.csv",
+      "bytes": 121253,
+      "sha256": "34adcff60c97ff292fdc5ab10f3a08e7f6de48ea62c76b2e789fe60b424c1520"
+    },
+    {
+      "path": "sources/pone.0275902.s004.csv",
+      "bytes": 1431,
+      "sha256": "17b242d825573e4e05293dc489096d391d449075e7743d8392ced0c1a41c9aa5"
+    },
+    {
+      "path": "sources/pone.0275902.s005.csv",
+      "bytes": 117,
+      "sha256": "51da5bb5ec80a50c9182b526528957cbdb02248f96509155ab69e9144b021e78"
+    },
+    {
+      "path": "sources/pone.0275902.s006.R",
+      "bytes": 13540,
+      "sha256": "0d2c3117ef5d7d11213cf1e7231e34e72fb2873456c937ea4e59716f73e2de81"
+    },
+    {
+      "path": "sources/pone.0275902.s007.R",
+      "bytes": 12825,
+      "sha256": "ff06db25c41a33116e6cf50dbca1572062221907ab3d20746f7336e8b426e65b"
+    },
+    {
+      "path": "sources/rcmp_archived_case.html",
+      "bytes": 13197,
+      "sha256": "3a3ca5b8dd3168f3a0687bafff8242da98feffa648209f2b6c18c8c3e69773c8"
+    },
+    {
+      "path": "sources/rcmp_archived_case.html.wire.gz",
+      "bytes": 4619,
+      "sha256": "4dd2f1a4ed81b438a85087a0819bde5b0e046455c21eb2e5be7674091b2834b2"
+    },
+    {
+      "path": "audit_sources/COPYING_GPL3.txt",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "audit_sources/SOURCE_LICENCES.txt",
+      "bytes": 671,
+      "sha256": "7cfdc0d16ee49eba926a25e6eee0c9ed634623ebbb631b0d37bf3d0a2bffb034"
+    },
+    {
+      "path": "audit_sources/assignR_commits_2022.json",
+      "bytes": 3267,
+      "sha256": "1a45e90385849ce799e4bb4e21c57999fa98ff9012b81b3fe5f40ed3afae177e"
+    },
+    {
+      "path": "audit_sources/assignR_tags.json",
+      "bytes": 9398,
+      "sha256": "4ea1667060122c3ab3108a3d546500c7774ea2f247f6b99300f696b2bcea93fc"
+    },
+    {
+      "path": "audit_sources/assignR_v2.2.1_DESCRIPTION",
+      "bytes": 774,
+      "sha256": "bf96d0ae1b3d62ae42da70d6ad2430083cd7072a1d3c501d768dd136aa1778fa"
+    },
+    {
+      "path": "audit_sources/assignR_v2.2.1_R_QA.R",
+      "bytes": 13407,
+      "sha256": "abcaba5499599cc8175eef859d53e990b1e92cdf246d3a2cf43e1862d4c31cc6"
+    },
+    {
+      "path": "audit_sources/assignR_v2.2.1_R_calRaster.R",
+      "bytes": 9512,
+      "sha256": "d8b2b92f75109153145decd072cc1b569049e384648ef69e74a9422876c0901f"
+    },
+    {
+      "path": "audit_sources/assignR_v2.2.1_R_getIsoscapes.R",
+      "bytes": 1979,
+      "sha256": "834c877f5f0dfebb5a1e5bc0f96229df83b8c5e63aea5f9ec2796d9da75969e7"
+    },
+    {
+      "path": "audit_sources/assignR_v2.2.1_R_isoStack.R",
+      "bytes": 2631,
+      "sha256": "a692ffe46b47d8cfb4f268679032fab34dcaddc6282b579b67a723923f56a01c"
+    },
+    {
+      "path": "audit_sources/assignR_v2.2.1_R_pdRaster.R",
+      "bytes": 9111,
+      "sha256": "4dc8bd8cd834790d9bb505e6d8ef155f1aef74d8c1e2d3c785ef9243d34b132a"
+    },
+    {
+      "path": "audit_sources/assignR_v2.2.1_man_isoStack.Rd",
+      "bytes": 1365,
+      "sha256": "fccd27c77606e873e28c78fd353a46805f6c7268939d699c9871f23aac68c482"
+    },
+    {
+      "path": "audit_sources/assignR_v2.2.1_man_pdRaster.Rd",
+      "bytes": 2743,
+      "sha256": "b5290f3cf02a9b322acbde0ca185da0d2ab81008528fe71b8356b423d13e44a1"
+    },
+    {
+      "path": "audit_sources/gstat_krige.html",
+      "bytes": 32803,
+      "sha256": "84ee63756a82415bd8965a30a01f755d327fd5a51b7b68176ef2adeb076d2b11"
+    },
+    {
+      "path": "audit_sources/manifest.json",
+      "bytes": 3769,
+      "sha256": "cf0fce2654bb3c520ec64e3156dad2917c32f7947174a4d0bff3e5f516098e8c"
+    }
+  ]
+}

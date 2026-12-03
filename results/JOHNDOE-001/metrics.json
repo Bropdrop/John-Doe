@@ -1,0 +1,362 @@
+{
+  "analysis_id": "JOHNDOE-001",
+  "cut_sensitivity": {
+    "carbon": [
+      {
+        "cut_cm": 4.0,
+        "far_mean_permil": -18.8747368421,
+        "far_minus_near_permil": 0.6815131579,
+        "far_n": 19,
+        "near_mean_permil": -19.55625,
+        "near_n": 8
+      },
+      {
+        "cut_cm": 4.5,
+        "far_mean_permil": -18.835,
+        "far_minus_near_permil": 0.725,
+        "far_n": 18,
+        "near_mean_permil": -19.56,
+        "near_n": 9
+      },
+      {
+        "cut_cm": 5.0,
+        "far_mean_permil": -18.79,
+        "far_minus_near_permil": 0.774,
+        "far_n": 17,
+        "near_mean_permil": -19.564,
+        "near_n": 10
+      },
+      {
+        "cut_cm": 5.5,
+        "far_mean_permil": -18.76,
+        "far_minus_near_permil": 0.7772727273,
+        "far_n": 16,
+        "near_mean_permil": -19.5372727273,
+        "near_n": 11
+      },
+      {
+        "cut_cm": 6.0,
+        "far_mean_permil": -18.7546666667,
+        "far_minus_near_permil": 0.7245,
+        "far_n": 15,
+        "near_mean_permil": -19.4791666667,
+        "near_n": 12
+      }
+    ],
+    "hydrogen": [
+      {
+        "cut_cm": 4.0,
+        "far_mean_permil": -60.8890040484,
+        "far_minus_near_permil": -1.5077540484,
+        "far_n": 19,
+        "near_mean_permil": -59.38125,
+        "near_n": 8
+      },
+      {
+        "cut_cm": 4.5,
+        "far_mean_permil": -60.78117094,
+        "far_minus_near_permil": -1.0167264956,
+        "far_n": 18,
+        "near_mean_permil": -59.7644444444,
+        "near_n": 9
+      },
+      {
+        "cut_cm": 5.0,
+        "far_mean_permil": -60.7330045247,
+        "far_minus_near_permil": -0.7850045247,
+        "far_n": 17,
+        "near_mean_permil": -59.948,
+        "near_n": 10
+      },
+      {
+        "cut_cm": 5.5,
+        "far_mean_permil": -60.7700673075,
+        "far_minus_near_permil": -0.804612762,
+        "far_n": 16,
+        "near_mean_permil": -59.9654545455,
+        "near_n": 11
+      },
+      {
+        "cut_cm": 6.0,
+        "far_mean_permil": -60.199405128,
+        "far_minus_near_permil": 0.5464282053,
+        "far_n": 15,
+        "near_mean_permil": -60.7458333333,
+        "near_n": 12
+      }
+    ],
+    "nitrogen": [
+      {
+        "cut_cm": 4.0,
+        "far_mean_permil": 9.1921052632,
+        "far_minus_near_permil": 0.4483552632,
+        "far_n": 19,
+        "near_mean_permil": 8.74375,
+        "near_n": 8
+      },
+      {
+        "cut_cm": 4.5,
+        "far_mean_permil": 9.2188888889,
+        "far_minus_near_permil": 0.4788888889,
+        "far_n": 18,
+        "near_mean_permil": 8.74,
+        "near_n": 9
+      },
+      {
+        "cut_cm": 5.0,
+        "far_mean_permil": 9.2276470588,
+        "far_minus_near_permil": 0.4546470588,
+        "far_n": 17,
+        "near_mean_permil": 8.773,
+        "near_n": 10
+      },
+      {
+        "cut_cm": 5.5,
+        "far_mean_permil": 9.226875,
+        "far_minus_near_permil": 0.4114204545,
+        "far_n": 16,
+        "near_mean_permil": 8.8154545455,
+        "near_n": 11
+      },
+      {
+        "cut_cm": 6.0,
+        "far_mean_permil": 9.2333333333,
+        "far_minus_near_permil": 0.3916666667,
+        "far_n": 15,
+        "near_mean_permil": 8.8416666667,
+        "near_n": 12
+      }
+    ],
+    "sulfur": [
+      {
+        "cut_cm": 4.0,
+        "far_mean_permil": 3.3547368421,
+        "far_minus_near_permil": 1.4797368421,
+        "far_n": 19,
+        "near_mean_permil": 1.875,
+        "near_n": 8
+      },
+      {
+        "cut_cm": 4.5,
+        "far_mean_permil": 3.3761111111,
+        "far_minus_near_permil": 1.3794444444,
+        "far_n": 18,
+        "near_mean_permil": 1.9966666667,
+        "near_n": 9
+      },
+      {
+        "cut_cm": 5.0,
+        "far_mean_permil": 3.3905882353,
+        "far_minus_near_permil": 1.2805882353,
+        "far_n": 17,
+        "near_mean_permil": 2.11,
+        "near_n": 10
+      },
+      {
+        "cut_cm": 5.5,
+        "far_mean_permil": 3.42625,
+        "far_minus_near_permil": 1.2517045455,
+        "far_n": 16,
+        "near_mean_permil": 2.1745454545,
+        "near_n": 11
+      },
+      {
+        "cut_cm": 6.0,
+        "far_mean_permil": 3.454,
+        "far_minus_near_permil": 1.2098333333,
+        "far_n": 15,
+        "near_mean_permil": 2.2441666667,
+        "near_n": 12
+      }
+    ]
+  },
+  "descriptive_split_at_5cm": {
+    "carbon": {
+      "cut_cm": 5.0,
+      "far_mean_permil": -18.79,
+      "far_minus_near_permil": 0.774,
+      "far_n": 17,
+      "near_mean_permil": -19.564,
+      "near_n": 10
+    },
+    "hydrogen": {
+      "cut_cm": 5.0,
+      "far_mean_permil": -60.7330045247,
+      "far_minus_near_permil": -0.7850045247,
+      "far_n": 17,
+      "near_mean_permil": -59.948,
+      "near_n": 10
+    },
+    "nitrogen": {
+      "cut_cm": 5.0,
+      "far_mean_permil": 9.2276470588,
+      "far_minus_near_permil": 0.4546470588,
+      "far_n": 17,
+      "near_mean_permil": 8.773,
+      "near_n": 10
+    },
+    "sulfur": {
+      "cut_cm": 5.0,
+      "far_mean_permil": 3.3905882353,
+      "far_minus_near_permil": 1.2805882353,
+      "far_n": 17,
+      "near_mean_permil": 2.11,
+      "near_n": 10
+    }
+  },
+  "exploratory_two_mean_fit": {
+    "SCN": {
+      "best_cut_cm": 4.75,
+      "interpretation": "exploratory fit only; not a p-value, time or route",
+      "sse_reduction_fraction": 0.6711427787,
+      "standardized_one_level_sse": 78.0,
+      "standardized_two_level_sse": 25.6508632624,
+      "variables": [
+        "sulfur",
+        "carbon",
+        "nitrogen"
+      ]
+    },
+    "SH": {
+      "best_cut_cm": 3.25,
+      "interpretation": "exploratory fit only; not a p-value, time or route",
+      "sse_reduction_fraction": 0.4101244386,
+      "standardized_one_level_sse": 52.0,
+      "standardized_two_level_sse": 30.6735291915,
+      "variables": [
+        "sulfur",
+        "hydrogen"
+      ]
+    },
+    "all_four": {
+      "best_cut_cm": 4.75,
+      "interpretation": "exploratory fit only; not a p-value, time or route",
+      "sse_reduction_fraction": 0.5123758916,
+      "standardized_one_level_sse": 104.0,
+      "standardized_two_level_sse": 50.7129072761,
+      "variables": [
+        "sulfur",
+        "hydrogen",
+        "carbon",
+        "nitrogen"
+      ]
+    }
+  },
+  "hydrogen_without_6cm": {
+    "cut_cm": 5.0,
+    "far_mean_permil": -60.1956923075,
+    "far_minus_near_permil": -0.2476923075,
+    "far_n": 16,
+    "near_mean_permil": -59.948,
+    "near_n": 10
+  },
+  "illustrative_growth_scenarios": [
+    {
+      "growth_cm_per_month": 0.8,
+      "nominal_13_5cm_age_months": 16.875,
+      "nominal_5cm_age_months": 6.25
+    },
+    {
+      "growth_cm_per_month": 1.0,
+      "nominal_13_5cm_age_months": 13.5,
+      "nominal_5cm_age_months": 5.0
+    },
+    {
+      "growth_cm_per_month": 1.2,
+      "nominal_13_5cm_age_months": 11.25,
+      "nominal_5cm_age_months": 4.1666666667
+    },
+    {
+      "growth_cm_per_month": 1.5,
+      "nominal_13_5cm_age_months": 9.0,
+      "nominal_5cm_age_months": 3.3333333333
+    }
+  ],
+  "individuals": 1,
+  "leave_one_section_out": {
+    "carbon": {
+      "interpretation": "leave-one-section sensitivity; not a confidence interval",
+      "max_delta_permil": 0.82275,
+      "min_delta_permil": 0.722125
+    },
+    "hydrogen": {
+      "interpretation": "leave-one-section sensitivity; not a confidence interval",
+      "max_delta_permil": -0.2476923075,
+      "min_delta_permil": -1.1052267469
+    },
+    "nitrogen": {
+      "interpretation": "leave-one-section sensitivity; not a confidence interval",
+      "max_delta_permil": 0.4876470588,
+      "min_delta_permil": 0.4387581699
+    },
+    "sulfur": {
+      "interpretation": "leave-one-section sensitivity; not a confidence interval",
+      "max_delta_permil": 1.3939215686,
+      "min_delta_permil": 1.1450326797
+    }
+  },
+  "length_cm": [
+    0.5,
+    13.5
+  ],
+  "observed_sections": 27,
+  "primary_coordinate": "reported hair length in centimetres",
+  "scope": {
+    "growth_rates_estimated_for_this_person": false,
+    "individual_identified": false,
+    "new_geographic_lead_claimed": false,
+    "published_geographic_maps_reproduced": false,
+    "raw_profile_recalculated": true,
+    "significance_testing_performed": false
+  },
+  "source_file": "sources/pone.0275902.s004.csv",
+  "source_sha256": "17b242d825573e4e05293dc489096d391d449075e7743d8392ced0c1a41c9aa5",
+  "summary": {
+    "carbon": {
+      "maximum_permil": -17.96,
+      "mean_permil": -19.0766666667,
+      "minimum_permil": -19.87,
+      "reported_analytical_sd_range_permil": [
+        0.01,
+        0.88
+      ],
+      "sample_sd_permil": 0.5069137387
+    },
+    "hydrogen": {
+      "maximum_permil": -57.24,
+      "mean_permil": -60.4422621081,
+      "minimum_permil": -69.33,
+      "reported_analytical_sd_range_permil": [
+        2.0,
+        2.0
+      ],
+      "sample_sd_permil": 2.5715118899
+    },
+    "nitrogen": {
+      "maximum_permil": 9.39,
+      "mean_permil": 9.0592592593,
+      "minimum_permil": 8.63,
+      "reported_analytical_sd_range_permil": [
+        0.0,
+        0.23
+      ],
+      "sample_sd_permil": 0.2455907466
+    },
+    "sulfur": {
+      "maximum_permil": 4.16,
+      "mean_permil": 2.9162962963,
+      "minimum_permil": 0.89,
+      "reported_analytical_sd_range_permil": [
+        0.3,
+        0.3
+      ],
+      "sample_sd_permil": 0.8132657251
+    }
+  },
+  "zero_analytical_sd_cells": [
+    {
+      "field": "d15N.sd",
+      "length_cm": 7.5
+    }
+  ]
+}

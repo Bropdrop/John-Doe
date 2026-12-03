@@ -1,0 +1,168 @@
+{
+  "schema": "supplemental_source_manifest_v1",
+  "purpose": "Primary public-status and case-provenance check",
+  "sources": [
+    {
+      "local_path": "sources/ncmpur_case.html",
+      "requested_url": "https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2014031015",
+      "resolved_url": "https://www.services.rcmp-grc.gc.ca/missing-disparus/case-dossier.jsf?case=2014031015",
+      "retrieved_utc": "2026-12-03T02:49:46.406195+00:00",
+      "byte_count": 18997,
+      "sha256": "89c96b3fae2644077b2f9d73d54e5ea57587d3138ca97f639bd2929e2ce35f1a",
+      "content_type": "text/html; charset=UTF-8",
+      "content_encoding_header": null,
+      "wire_byte_count": 19008,
+      "wire_sha256": "cc0a18890db65d11c42b6deade49a77c60761a5bc033611353a28aaf6a50ac67",
+      "transfer_gzip_decoded": false,
+      "source_content_modified": true,
+      "evidence_locators": [
+        {
+          "needle": "A male was located",
+          "html_line": 139,
+          "html_context": " \n        <main role=\"main\" property=\"mainContentOfPage\" class=\"container\">\n\t\t\t<h1 id=\"wb-cont\" property=\"name\" class=\"page-header\">\n\t\t\t\tCase reference: 2014031015</h1>\n\t\t\t<section>\n\t\t\t\t<div>\n\t\t\t\t\t<p>A male was located deceased in a wooded area near the Halifax International Airport, in Nova Scotia. No identification was located in the surrounding area. A composite sketch and reconstruction model of the male have been developed, however the male remains unidentified.</p>\n\t\t\t\t\t<p>\n\t\t\t\t\t\tThis case has <strong>1</strong>\n\t\t\t\t\t\tUnidentified\n\t\t\t\t\t</p>\n\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t<strong>Discovered at </strong"
+        },
+        {
+          "needle": "Discovered on",
+          "html_line": 174,
+          "html_context": "wb-tabs ignore-session\">\n\t\t<div class=\"wb-eqht tabpanels\">\n\t\t\t<details id=\"tab1-0\" open=\"open\"> <summary>Personal details</summary>\n\t\t\t<section class=\"hght-inhrt\">\n\t\t\t<dl class=\"dl-horizontal\">\n\n\t<dt>Discovered on</dt>\n\t<dd>October 12, 2004</dd>\n\t\t<dt>Est. age</dt>\n\t\t<dd>20 to 30</dd>\n\t\t<dt>Gender</dt>\n\t\t<dd>Male</dd>\n\t\t<dt>Bio group</dt>\n\t\t<dd>Black</dd>\n\t\t<dt>Eye colour</dt>\n\t\t<dd>Brown</dd>\n\t\t<dt>Hair</dt>\n\t\t<dd>Black, Dreadlocks style</dd>\n\t\t<dt>Teeth</dt>\n\t\t<dd>Good</dd>\n\t\t<dt>Height</dt>\n\t\t<dd>179cm / 5ft 10in to 181cm / 5ft 11in</dd>\n\t\t<dt>Weight</dt>\n\t\t<dd>73kg / 161lb</dd>\n\t\t<dt>Build"
+        },
+        {
+          "needle": "October 12",
+          "html_line": 175,
+          "html_context": "\n\t\t<div class=\"wb-eqht tabpanels\">\n\t\t\t<details id=\"tab1-0\" open=\"open\"> <summary>Personal details</summary>\n\t\t\t<section class=\"hght-inhrt\">\n\t\t\t<dl class=\"dl-horizontal\">\n\n\t<dt>Discovered on</dt>\n\t<dd>October 12, 2004</dd>\n\t\t<dt>Est. age</dt>\n\t\t<dd>20 to 30</dd>\n\t\t<dt>Gender</dt>\n\t\t<dd>Male</dd>\n\t\t<dt>Bio group</dt>\n\t\t<dd>Black</dd>\n\t\t<dt>Eye colour</dt>\n\t\t<dd>Brown</dd>\n\t\t<dt>Hair</dt>\n\t\t<dd>Black, Dreadlocks style</dd>\n\t\t<dt>Teeth</dt>\n\t\t<dd>Good</dd>\n\t\t<dt>Height</dt>\n\t\t<dd>179cm / 5ft 10in to 181cm / 5ft 11in</dd>\n\t\t<dt>Weight</dt>\n\t\t<dd>73kg / 161lb</dd>\n\t\t<dt>Build</dt>\n\t\t<dd>Medium</dd>\n"
+        },
+        {
+          "needle": "2011-55984",
+          "html_line": 263,
+          "html_context": "t any of the following:</h3>\n\n\t\t\t\t\t<ol>\n\t\t\t\t\t\t\t<li>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t<strong> Halifax Regional Police </strong>\n\t\t\t\t\t\t\t\t\t1-902-490-5333 <br />\n                                    Reference Case#: 2011-55984\n                                \n\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t</li>\n\n\t\t\t\t\t\t<li>\n\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t<strong>Crime Stoppers: 1-800-222-TIPS(8477)</strong>\n\t\t\t\t\t\t\t\tor online at <a rel=\"external\" href=\"https://www.canadiancrimestoppers.org/submit-a-tip/submit-a-tip\" target=\"_blank\">https://www.canadiancrimestoppers.org/submit-a-tip/submit-a-tip</a>\n\t\t\t\t\t\t\t\t<br /> Crime Stoppers provides anonymous ti"
+        },
+        {
+          "needle": "December 2, 2026",
+          "html_line": 249,
+          "html_context": "ure></li>\n\t\t\t</ul>\n\t\t\t</section> </details>\n\n\t\t</div>\n\t\t\n\t</div>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</section>\n\t\t\t\t\t\n\t\t\t\t</section>\n\n\n\t\t\t\t<section class=\"alert alert-danger mrgn-tp-md\">\n\t\t\t\t\t<p>\n\t\t\t\t\t\tAs of <strong>December 2, 2026</strong>.\n\t\t\t\t\t\tVerify current information and status at <a href=\"https://www.canadasmissing.ca\">www.canadasmissing.ca</a>\n\t\t\t\t\t\tor contact the agency below.\n\t\t\t\t\t</p>\n\t\t\t\t</section>\n\n\t\t\t\t<section class=\"alert alert-warning\">\n\t\t\t\t\t<h3>If you have information on this case, please contact any of the following:</h3>\n\n\t\t\t\t\t<ol>\n\t\t\t\t\t\t\t<li>\n\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\t\t\t<strong> Halifax Regiona"
+        },
+        {
+          "needle": "2023-05-10",
+          "html_line": 336,
+          "html_context": "iv>\n\t\t\t\t</section>\n\t\t\t</section>\n                        \n            <dl id=\"wb-dtmd\" property=\"dateModified\">\n                <dt>Date modified: </dt>\n                <dd>\n                    <time>2023-05-10</time>\n                </dd>\n            </dl>\n        </main>\n        \n        <footer role=\"contentinfo\" id=\"wb-info\" class=\"visible-sm visible-md visible-lg wb-navcurr\">\n            <div class=\"container\">\n                <nav role=\"navigation\">\n                    <h2>Site Information</h2>\n                    <ul id=\"gc-tctr\" class=\"list-inline\">\n                        <li><a rel=\""
+        },
+        {
+          "needle": "Real Madrid",
+          "html_line": 207,
+          "html_context": "gal\">\n\t\t\t\t<dl class=\"dl-horizontal\">\n\t\t\t\t\t\t<dt>Boots</dt>\n\t\t\t\t\t\t<dd>Beige, Hiking boots \"Timberland\" brand</dd>\n\t\t\t\t\t\t<dt>Pants</dt>\n\t\t\t\t\t\t<dd>Denim, Blue</dd>\n\t\t\t\t\t\t<dt>Sweater</dt>\n\t\t\t\t\t\t<dd>Blue, \"Real Madrid\" soccer jersey</dd>\n\t\t\t\t\t\t<dt>Sweater</dt>\n\t\t\t\t\t\t<dd>Grey</dd>\n\t\t\t\t</dl> </section> </details>\n\n\t\t\t<details id=\"tab3-0\"> <summary>\n\t\t\tGallery <span class=\"badge\">4</span> </summary> <section id=\"subject_gallery_0\" class=\"wb-lbx lbx-gal hght-inhrt\">\n\t\t\t<ul class=\"list-inline\">\n\t\t\t\t\t<li class=\"col-md-3\"><figure class=\"thumbnail\">\n\t\t\t\t\t\t<a href=\"showImage?id=53441\" title=\"Case reference: "
+        }
+      ],
+      "claims": [
+        {
+          "claim": "Official page currently displays case 2014031015 as unidentified.",
+          "source_locator": "main > section > div > p:first-of-type",
+          "exact_text": "A male was located deceased in a wooded area near the Halifax International Airport, in Nova Scotia. No identification was located in the surrounding area. A composite sketch and reconstruction model of the male have been developed, however the male remains unidentified."
+        },
+        {
+          "claim": "Discovery date shown is October 12, 2004.",
+          "source_locator": "details#tab1-0 dl dt[text()=\"Discovered on\"] + dd",
+          "exact_text": "October 12, 2004"
+        },
+        {
+          "claim": "Clothing/features list includes a blue Real Madrid jersey.",
+          "source_locator": "details#tab2-0 dl",
+          "exact_text": "Blue, \"Real Madrid\" soccer jersey"
+        },
+        {
+          "claim": "Public contact agency is Halifax Regional Police; reference case is 2011-55984.",
+          "source_locator": "section.alert.alert-warning > ol > li:first-of-type > p",
+          "exact_text": "Halifax Regional Police 1-902-490-5333 Reference Case#: 2011-55984",
+          "whitespace_normalized": true
+        },
+        {
+          "claim": "As of date displayed separately from record modification date.",
+          "source_locator": "section.alert.alert-danger strong",
+          "exact_text": "December 2, 2026"
+        },
+        {
+          "claim": "Page modification date is May 10, 2023.",
+          "source_locator": "dl#wb-dtmd time",
+          "exact_text": "2023-05-10"
+        }
+      ],
+      "original_byte_count": 19008,
+      "original_sha256": "cc0a18890db65d11c42b6deade49a77c60761a5bc033611353a28aaf6a50ac67",
+      "transformation": "Removed one transient anonymous JSF form-state value before public repository preservation; case text and all evidence fields unchanged. Original byte count and hash retained."
+    },
+    {
+      "local_path": "sources/rcmp_archived_case.html",
+      "requested_url": "https://web.archive.org/web/20220516103224id_/https://www.rcmp-grc.gc.ca/cc-afn/doe-john-eng.htm",
+      "resolved_url": "https://web.archive.org/web/20220516103224id_/https://www.rcmp-grc.gc.ca/cc-afn/doe-john-eng.htm",
+      "retrieved_utc": "2026-12-03T02:49:48.895186+00:00",
+      "byte_count": 13197,
+      "sha256": "3a3ca5b8dd3168f3a0687bafff8242da98feffa648209f2b6c18c8c3e69773c8",
+      "content_type": "text/html; charset=utf-8",
+      "content_encoding_header": "gzip",
+      "wire_byte_count": 4619,
+      "wire_sha256": "4dd2f1a4ed81b438a85087a0819bde5b0e046455c21eb2e5be7674091b2834b2",
+      "transfer_gzip_decoded": true,
+      "source_content_modified": false,
+      "evidence_locators": [
+        {
+          "needle": "October 8th",
+          "html_line": 277,
+          "html_context": "\r\n\n<!-- InstanceBeginEditable name=\"content\" -->\n<h2>Cold Case Files</h2>\n\n<p><strong>Location</strong> : Near Halifax International Airport, Halifax, Nova Scotia</p>\n<p><strong>Details</strong> : On October 8th, 2004 a body of a badly decomposed male was discovered in a wooded area near the Halifax International Airport. Male appeared to have both ears pierced although no jewelry was present. The male was wearing Lee blue jeans (size 32/32), a multicolored dress shirt, &ldquo;Emilio&rdquo; grey sweater (size medium), new Timberland Hiking Boots (beige) (size 9) and a brown leather belt. Locat"
+        },
+        {
+          "needle": "November 18th",
+          "html_line": 284,
+          "html_context": "n Doe\" height=\"150\" src=\"/cc-afn/images/doe-john2.jpg\" width=\"112\" /></a></div>\n</div>\n<p class=\"alignCenter\"><strong>Facial reconstruction of John Doe - click thumbnail to enlarge</strong></p>\n<p>On November 18th, 2005, the body of John DOE was exhumed, re-examined by a forensic anthropologist. The forensic anthropologist determined the male to be Black African with European Descent, late twenties or early thirties with medium length dread-lock type hair, 5&#39;11 and 160 lbs and is described as athletic in nature</p>\n<p>The skull was sent to an RCMP forensic artist for the completion of a fa"
+        },
+        {
+          "needle": "2004-3757",
+          "html_line": 287,
+          "html_context": "hment, Lower Sackville Office, Lower Sackville, NS (902)864-6000 ph or (902)-864-6010 fx or Crime Stoppers at 1-800-222-(8477)</p>\n<p><strong>File:</strong> Halifax Detachment, Lower Sackville File # 2004-3757</p>\n<!-- InstanceEndEditable -->\n\r\n\r\n\t\t</div>\t</div>\r\n\t<!-- CONTENT ENDS | FIN DU CONTENU -->\r\n\t<!-- THREE COLUMN LAYOUT ENDS | FIN DE LA MISE EN PAGE DE TROIS COLONNES -->\r\n\r\n\t<!-- FOOTER BEGINS | DEBUT DU PIED DE LA PAGE -->\r\n\t<div class=\"footer\">\r\n\t\t<div class=\"footerline\"></div>\r\n\t\t<div class=\"foot1\">\r\n\r\n\t\t<!-- DATE MODIFIED BEGINS | DEBUT DE LA DATE DE MODIFICATION -->\r\n\t\t\t\tDate Mod"
+        },
+        {
+          "needle": "Dolce",
+          "html_line": 277,
+          "html_context": "ulticolored dress shirt, &ldquo;Emilio&rdquo; grey sweater (size medium), new Timberland Hiking Boots (beige) (size 9) and a brown leather belt. Located near the body was a pair of dark framed &ldquo;Dolce &amp; Gabbana&rdquo; prescription glasses as well as a &ldquo;Dorcy&rdquo; flashlight. Also located in close proximity to the body was a dark coloured &ldquo;Mckinley&rdquo; back pack containing various items of clothing folded and packed in neat fashion.</p>\n<div class=\"container3col\">\n\t<div class=\"col alignCenter\"><a href=\"/cc-afn/images/doe-john4-a.jpg\"><img alt=\"Facial reconstruction of "
+        },
+        {
+          "needle": "Date Modified",
+          "html_line": 301,
+          "html_context": "FOOTER BEGINS | DEBUT DU PIED DE LA PAGE -->\r\n\t<div class=\"footer\">\r\n\t\t<div class=\"footerline\"></div>\r\n\t\t<div class=\"foot1\">\r\n\r\n\t\t<!-- DATE MODIFIED BEGINS | DEBUT DE LA DATE DE MODIFICATION -->\r\n\t\t\t\tDate Modified: <span class=\"date\">2006-12-01</span>\r\n\t\t<!-- DATE MODIFIED ENDS | FIN DE LA DATE DE MODIFICATION -->\r\n\t\t</div>\r\n\t\t<div class=\"foot2\"><a href=\"#tphp\" title=\"Return to Top of Page\"><img class=\"uparrow\" src=\"/theme/images/tphp.gif\" width=\"19\" height=\"12\" alt=\"\" /><br />Top of Page</a></div>\r\n\t\t<div class=\"foot3\"><a href=\"/en/terms-conditions\">Important Notices</a></div>\r\n\t</div>\r\n\r\n\t<!"
+        }
+      ],
+      "wire_copy": "/workspace/scratch/c5e6eb00d3f9/halifax_john_doe_001/sources/rcmp_archived_case.html.wire.gz",
+      "claims": [
+        {
+          "claim": "Original police case page gives discovery date October 8, 2004.",
+          "source_locator": "editable content paragraph beginning <strong>Details</strong>, html line 277",
+          "exact_text": "On October 8th, 2004 a body of a badly decomposed male was discovered in a wooded area near the Halifax International Airport."
+        },
+        {
+          "claim": "Original police page lists worn clothing and nearby objects.",
+          "source_locator": "same Details paragraph, html line 277",
+          "exact_text": "The male was wearing Lee blue jeans (size 32/32), a multicolored dress shirt, “Emilio” grey sweater (size medium), new Timberland Hiking Boots (beige) (size 9) and a brown leather belt. Located near the body was a pair of dark framed “Dolce & Gabbana” prescription glasses as well as a “Dorcy” flashlight. Also located in close proximity to the body was a dark coloured “Mckinley” back pack containing various items of clothing folded and packed in neat fashion."
+        },
+        {
+          "claim": "Original police page gives exhumation date November 18, 2005.",
+          "source_locator": "editable content paragraph beginning On November 18th, html line 284",
+          "exact_text": "On November 18th, 2005, the body of John DOE was exhumed, re-examined by a forensic anthropologist."
+        },
+        {
+          "claim": "Original police file number is 2004-3757.",
+          "source_locator": "editable content paragraph beginning <strong>File:</strong>, html line 287",
+          "exact_text": "Halifax Detachment, Lower Sackville File # 2004-3757"
+        },
+        {
+          "claim": "Underlying archived page modification date is December 1, 2006.",
+          "source_locator": ".footer .foot1 span.date",
+          "exact_text": "2006-12-01"
+        }
+      ]
+    }
+  ],
+  "interpretation_notes": [
+    "The live page has an As of date separate from its Date modified field. The As of display alone does not establish that case content was updated that day; dynamic generation was not independently tested.",
+    "The live page Date modified is 2023-05-10.",
+    "The archived snapshot date is 2022-05-16; the archived underlying page says Date Modified 2006-12-01.",
+    "No explanation for discovery-date or investigating-agency/file-number differences is established."
+  ]
+}

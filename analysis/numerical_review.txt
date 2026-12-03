@@ -1,0 +1,66 @@
+JOHNDOE-001 INDEPENDENT NUMERICAL REVIEW
+
+Method: The original published .s004 CSV was independently read with csv.DictReader;
+numeric strings were converted to Decimal at 60-digit precision. The analysis
+module was neither imported nor called; expected values were recomputed directly
+and compared with results/JOHNDOE-001/metrics.json. Means and
+variances were independently computed from sums and sums of squares; two-level
+fits used within-group sums of squares divided by full-profile sample variances.
+No significance tests, geographic assignments, identity matching or external
+communications were performed.
+
+Source SHA-256 independently confirmed: 17b242d825573e4e05293dc489096d391d449075e7743d8392ced0c1a41c9aa5
+Numerical/structural comparisons: 221; failures: 0.
+Maximum absolute numerical discrepancy: 4.81481481481481481481481481481481481481481481481E-11
+Tolerance: 5.1E-11 (published metrics are rounded to ten decimal places).
+
+PASS: 27 ordered sections, lengths 0.5 through 13.5 cm in 0.5 cm increments.
+PASS: Fixed 5 cm comparison contains ten near-end observations (<=5 cm) and
+seventeen far-end observations (>5 cm). All summaries, counts, extrema and
+analytical SD ranges agree with the independent calculation.
+
+Fixed 5 cm contrast, far minus near (per mil):
+  sulfur: near 2.1100000000; far 3.3905882353; delta 1.2805882353
+  hydrogen: near -59.9480000000; far -60.7330045247; delta -0.7850045247
+  carbon: near -19.5640000000; far -18.7900000000; delta 0.7740000000
+  nitrogen: near 8.7730000000; far 9.2276470588; delta 0.4546470588
+
+PASS: All 20 cutoff-sensitivity contrasts match independently recalculated values.
+Tested cutoffs: 4, 4.5, 5, 5.5 and 6 cm. Delta ranges (per mil):
+  sulfur: 1.2098333333 to 1.4797368421
+  hydrogen: -1.5077540484 to 0.5464282053
+  carbon: 0.6815131579 to 0.7772727273
+  nitrogen: 0.3916666667 to 0.4788888889
+
+PASS: All 27 single-section omissions were recalculated for each isotope.
+At the fixed 5 cm split, leave-one-section delta extrema (per mil):
+  sulfur: min 1.1450326797 when omitting 1.5 cm; max 1.3939215686 when omitting 5 cm
+  hydrogen: min -1.1052267469 when omitting 4.5 cm; max -0.2476923075 when omitting 6 cm
+  carbon: min 0.7221250000 when omitting 10.5 cm; max 0.8227500000 when omitting 12.5 cm
+  nitrogen: min 0.4387581699 when omitting 3 cm; max 0.4876470588 when omitting 5 cm
+
+PASS: Omitting only hydrogen at 6 cm leaves near n=10, far n=16; delta -0.2476923075 per mil.
+PASS: Exploratory two-level fits and all four illustrative growth-rate scenarios match.
+  SCN best split: 4.75 cm; all four: 4.75 cm; SH: 3.25 cm.
+  These fitted split locations are distinct from the fixed 5 cm group definition.
+PASS: The single zero reported analytical SD is nitrogen at 7.5 cm, preserved
+and flagged; it is not used as an infinite precision weight.
+
+SCIENTIFIC WORDING REVIEW
+PASS: Protocol and script describe one correlated hair bundle; no p-values,
+geographical routes, identification claims or individual growth-rate estimates.
+PASS: Analytical SDs are distinguished from total chronology, diet, preservation
+and map uncertainty. Unweighted descriptive means are consistent with protocol.
+PASS: Sulfur, carbon and nitrogen far-minus-near contrasts remain positive for
+every tested cutoff and every single-section omission. This is descriptive
+sensitivity, not a confidence interval or proof of a biological mechanism.
+PASS: Hydrogen is explicitly less robust: its cutoff contrast changes sign
+at 6 cm, and removing the 6 cm observation reduces its fixed-split magnitude.
+No arithmetic or implementation fixes are required for the reviewed deliverables.
+
+BOUNDARIES OF THIS REVIEW
+This review checks arithmetic and wording, not the original laboratory analysis,
+historical publication map reproduction, the personal hair-growth rate or the
+circumstances of death. It does not independently establish when the protocol
+was originally written. The plot-generation wording was read; image rendering
+and layout were not part of this numerical review.

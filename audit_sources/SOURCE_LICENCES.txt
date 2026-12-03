@@ -1,0 +1,4 @@
+assignR source and manual fragments: original SPATIAL-Lab/assignR package, version 2.2.1, commit 4b87d35163f97b02970cb612a5e05054ae3d3962; package DESCRIPTION declares GPL-3. Preserved unmodified for source inspection and audit. Upstream: https://github.com/SPATIAL-Lab/assignR/tree/4b87d35163f97b02970cb612a5e05054ae3d3962
+GPL-3 license text: https://www.gnu.org/licenses/gpl-3.0.txt
+The gstat page is a retained copy of the maintainer's reference documentation, https://r-spatial.github.io/gstat/reference/krige.html. Use the URL for attribution; no license change is claimed.
+The code audit is an independently written analysis, not a modified copy of either package.

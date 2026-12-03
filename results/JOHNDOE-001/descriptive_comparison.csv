@@ -1,0 +1,5 @@
+isotope,cut_cm,near_n,far_n,near_mean_permil,far_mean_permil,far_minus_near_permil
+sulfur,5.0,10,17,2.11,3.3905882353,1.2805882353
+hydrogen,5.0,10,17,-59.948,-60.7330045247,-0.7850045247
+carbon,5.0,10,17,-19.564,-18.79,0.774
+nitrogen,5.0,10,17,8.773,9.2276470588,0.4546470588

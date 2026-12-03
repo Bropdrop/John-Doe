@@ -1,0 +1,74 @@
+[
+  {
+    "path": "sources/pone.0275902.s001.csv",
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0275902.s001&type=supplementary",
+    "resolved_url": "https://corpus-prod.f505aadad1e46610c8f8563037eb3c4b.r2.cloudflarestorage.com/10.1371/journal.pone.0275902/1/pone.0275902.s001.csv",
+    "bytes": 46200,
+    "sha256": "8012278879800f7b591a1b637c5f1d573c57c1bd45f6e490d852081f303a1bb9",
+    "content_type": "text/csv",
+    "retrieved_utc": "2026-12-03T02:48:40.623285+00:00"
+  },
+  {
+    "path": "sources/pone.0275902.s002.csv",
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0275902.s002&type=supplementary",
+    "resolved_url": "https://corpus-prod.f505aadad1e46610c8f8563037eb3c4b.r2.cloudflarestorage.com/10.1371/journal.pone.0275902/1/pone.0275902.s002.csv",
+    "bytes": 190147,
+    "sha256": "efab2a29b4e2ecd453982bad4294b63342ee6f72bb0a332ae4e06ed90e8c2bbc",
+    "content_type": "text/csv",
+    "retrieved_utc": "2026-12-03T02:48:40.634504+00:00"
+  },
+  {
+    "path": "sources/pone.0275902.s003.csv",
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0275902.s003&type=supplementary",
+    "resolved_url": "https://corpus-prod.f505aadad1e46610c8f8563037eb3c4b.r2.cloudflarestorage.com/10.1371/journal.pone.0275902/1/pone.0275902.s003.csv",
+    "bytes": 121253,
+    "sha256": "34adcff60c97ff292fdc5ab10f3a08e7f6de48ea62c76b2e789fe60b424c1520",
+    "content_type": "text/csv",
+    "retrieved_utc": "2026-12-03T02:48:40.682148+00:00"
+  },
+  {
+    "path": "sources/pone.0275902.s004.csv",
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0275902.s004&type=supplementary",
+    "resolved_url": "https://corpus-prod.f505aadad1e46610c8f8563037eb3c4b.r2.cloudflarestorage.com/10.1371/journal.pone.0275902/1/pone.0275902.s004.csv",
+    "bytes": 1431,
+    "sha256": "17b242d825573e4e05293dc489096d391d449075e7743d8392ced0c1a41c9aa5",
+    "content_type": "text/csv",
+    "retrieved_utc": "2026-12-03T02:48:40.622436+00:00"
+  },
+  {
+    "path": "sources/pone.0275902.s005.csv",
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0275902.s005&type=supplementary",
+    "resolved_url": "https://corpus-prod.f505aadad1e46610c8f8563037eb3c4b.r2.cloudflarestorage.com/10.1371/journal.pone.0275902/1/pone.0275902.s005.csv",
+    "bytes": 117,
+    "sha256": "51da5bb5ec80a50c9182b526528957cbdb02248f96509155ab69e9144b021e78",
+    "content_type": "text/csv",
+    "retrieved_utc": "2026-12-03T02:48:47.120272+00:00"
+  },
+  {
+    "path": "sources/pone.0275902.s006.R",
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0275902.s006&type=supplementary",
+    "resolved_url": "https://corpus-prod.f505aadad1e46610c8f8563037eb3c4b.r2.cloudflarestorage.com/10.1371/journal.pone.0275902/1/pone.0275902.s006.R",
+    "bytes": 13540,
+    "sha256": "0d2c3117ef5d7d11213cf1e7231e34e72fb2873456c937ea4e59716f73e2de81",
+    "content_type": "application/octet-stream",
+    "retrieved_utc": "2026-12-03T02:48:47.117916+00:00"
+  },
+  {
+    "path": "sources/pone.0275902.s007.R",
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0275902.s007&type=supplementary",
+    "resolved_url": "https://corpus-prod.f505aadad1e46610c8f8563037eb3c4b.r2.cloudflarestorage.com/10.1371/journal.pone.0275902/1/pone.0275902.s007.R",
+    "bytes": 12825,
+    "sha256": "ff06db25c41a33116e6cf50dbca1572062221907ab3d20746f7336e8b426e65b",
+    "content_type": "application/octet-stream",
+    "retrieved_utc": "2026-12-03T02:48:47.353828+00:00"
+  },
+  {
+    "path": "sources/article.html",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0275902",
+    "resolved_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0275902",
+    "bytes": 287227,
+    "sha256": "8fc4b30e814a9fc14e6fa9c505477073cf2ff41c9a751b5472c0e7dd23ba3f7f",
+    "content_type": "text/html;charset=UTF-8",
+    "retrieved_utc": "2026-12-03T02:48:44.735817+00:00"
+  }
+]
