@@ -1,0 +1,5 @@
+# Preserve evidence bytes, including original encodings and line endings.
+sources/** -text -whitespace
+audit_sources/** -text -whitespace
+# Frozen numeric results and figures must also survive checkout unchanged.
+results/** -text -whitespace
